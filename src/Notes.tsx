@@ -6,6 +6,9 @@ import Clock from "./Clock";
 import Globe from "./Globe";
 import Waveform from "./Waveform";
 import ActivityLog from "./ActivityLog";
+import Countdown from "./Countdown";
+
+const target = new Date(2026, 11, 26, 16, 30);
 
 export default function Notes() {
   const [activePath, setActivePath] = useState<string | null>(null);
@@ -25,6 +28,7 @@ export default function Notes() {
           <Globe />
           <Waveform />
           <ActivityLog />
+          <Countdown target={target} text="Nastia is back!" />
         </div>
       </SidePanel>
     </div>
